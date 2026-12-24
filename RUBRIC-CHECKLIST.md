@@ -8,7 +8,7 @@
 | Agent | 20 | Natural-language order and yes-to-place in Chromium; ambiguity and quantity edits tested | Configure Groq, test it and practise one successful swap |
 | Guardrails | 15 | Backend diet/allergen/budget refusal; no descriptions in MCP output; stale, cross-user, replayed confirmations denied; high-value second yes | Re-run tests on deployed version and demonstrate denial live |
 | Evals | 10 | 40 official intents, actual measurements in README and eval-results.json | Re-run against live app with final configuration; inspect failed cases |
-| Engineering | 10 | Modular implementation, 9 local automated tests, mobile check, architecture notes and Dockerfile | Publish the new public repo; deploy app and test both links independently |
+| Engineering | 10 | Modular implementation, 10 local automated tests, mobile check, architecture notes and Dockerfile | Publish the new public repo; deploy app and test both links independently |
 | Bonus | capped | Supported Hinglish input and preview, tool trace, prior-order memory and live simulated tracking | Demonstrate the exact supported examples; do not claim voice or group orders |
 
 ## What to explain in your own words

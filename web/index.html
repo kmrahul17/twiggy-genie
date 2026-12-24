@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Twiggy Genie · Order by conversation</title>
+<link rel="stylesheet" href="/assets/style.css">
+<body>
+<header><div class="brand"><span class="mark" aria-hidden="true">T</span><div>Twiggy <b>Genie</b><small>INDIA AI OPEN · PROJECT DEMO</small></div></div><div class="chip"><span></span> Simulated orders</div></header>
+<main>
+  <section id="gate" class="panel welcome">
+    <span class="eyebrow">THE FOOD ORDERING AGENT</span>
+    <h1>Say what you’re craving.</h1>
+    <p>Set your dietary restrictions, tell Genie what sounds good, and review the final cart before anything is ordered.</p>
+    <form id="profile-form">
+      <div class="fields">
+        <label>City<select id="city"><option>Hyderabad</option><option>Bengaluru</option><option>Mumbai</option><option>Delhi</option><option>Chennai</option><option>Pune</option></select></label>
+        <label>Diet<select id="diet"><option value="veg">Vegetarian</option><option value="jain">Jain</option><option value="eggetarian">Eggetarian</option><option value="nonveg">Non-vegetarian</option></select></label>
+        <label>Allergens (comma separated)<input id="allergens" placeholder="peanut, dairy" maxlength="120"></label>
+        <label>Budget (₹)<input id="budget" type="number" min="1" max="100000" value="500" required></label>
+      </div>
+      <details><summary>Account, address and coordinates</summary>
+        <div class="fields account">
+          <label>Email<input type="email" id="email" autocomplete="username"></label>
+          <label>Password<input id="password" type="password" minlength="8" autocomplete="current-password"></label>
+          <label>Address<input id="address" autocomplete="street-address" maxlength="250"></label>
+          <label>Latitude (optional)<input id="lat" type="number" step="any" min="-90" max="90"></label>
+          <label>Longitude (optional)<input id="lng" type="number" step="any" min="-180" max="180"></label>
+        </div>
+      </details>
+      <div class="actions"><button data-mode="demo" type="submit">Try a demo order</button><button data-mode="signup" type="submit" class="secondary">Create account</button><button data-mode="login" type="submit" class="secondary">Log in</button></div>
+    </form>
+    <p class="muted">No money moves. ETAs are estimates; without coordinates, we use the city centre. Allergen information is limited to this demo dataset.</p>
+    <p id="gate-error" class="error" role="alert"></p>
+  </section>
+  <section id="workspace" hidden>
+    <div class="grid">
+      <section class="panel chat">
+        <div class="panel-head"><div><span class="eyebrow">GENIE CHAT</span><h1>What’s on the menu?</h1></div><button type="button" id="reset" class="secondary">Sign out</button></div>
+        <div id="profile-label" class="profile-label"></div>
+        <div id="messages" class="messages" role="log" aria-live="polite"></div>
+        <div id="quick" class="quick"><button type="button" class="secondary prompt">Find me something spicy under ₹300</button><button type="button" class="secondary prompt">Show my cart</button></div>
+        <form id="chat-form"><label class="sr-only" for="message">Your message</label><input id="message" placeholder="Ask for dinner, edit the cart, or track an order…" required maxlength="1500"><button id="send" type="submit">Send</button></form>
+      </section>
+      <aside class="side">
+        <section class="panel"><span class="eyebrow">ORDER PREVIEW</span><h2>Your basket</h2><div id="cart" aria-live="polite" class="muted">Nothing in the basket yet.</div><button id="confirm" hidden type="button">Confirm simulated order</button></section>
+        <section class="panel" id="tracking" hidden><span class="eyebrow">SIMULATED DELIVERY</span><h2>Order status</h2><div id="tracking-text" aria-live="polite"></div></section>
+        <section class="panel"><span class="eyebrow">AUDIT TRAIL</span><h2>Tool activity</h2><ol id="traces" aria-live="polite"><li class="muted">Tool calls will appear here.</li></ol></section>
+      </aside>
+    </div>
+  </section>
+</main>
+<footer>Built for AccioJob India AI Open. Powered by authenticated MCP tools.</footer>
+<script type="module" src="/assets/app.js"></script>
+</body>
+</html>

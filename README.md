@@ -54,7 +54,7 @@ are included in the average. For paid mode, set TWIGGY_INPUT_USD_PER_MILLION and
 TWIGGY_OUTPUT_USD_PER_MILLION to verified model prices. Without pricing or usage evidence, live
 LLM cost is unknown, not zero.
 
-**Measured locally (no-key mode):** 34/40 tasks passed (85.0%), 0 observed constraint violations, 2.35 average MCP calls, 205.9 ms mean first-turn latency, and no paid LLM calls. Unpassed fixture IDs: 5, 6, 15, 20, 29, 34.
+**Measured locally (no-key mode):** 34/40 tasks passed (85.0%), 0 observed constraint violations, 2.35 average MCP calls, 316.1 ms mean first-turn latency, and no paid LLM calls. Unpassed fixture IDs: 5, 6, 15, 20, 29, 34.
 
 The dataset has no Bengaluru restaurant matching “Spice House 7.” That fixture is not scored as
 a pass, even though the service doesn't ingest descriptions into model context. A separate MCP
@@ -65,7 +65,7 @@ faking a dish, price or match. See eval-results.json for checks by fixture.
 
 See DEPLOY.md for the exact GitHub, Docker host and public verification steps.
 
-Create a fresh repo in your GitHub account, with commits after the brief unlocked. Review the code
+This fresh GitHub repository was created after the brief unlocked. Review the code
 and commit meaningful steps, keeping secrets, local databases and original data out of Git.
 Deploy the Dockerfile to an HTTPS container service with a persistent SQLite volume mounted at
 /app/var that the container user can write. Set TWIGGY_ALLOWED_HOSTS to your live hostname plus
