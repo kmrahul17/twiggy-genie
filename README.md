@@ -1,5 +1,9 @@
 # Twiggy Genie
 
+**[Open the live demo](https://twiggy-genie-3yff.onrender.com)** · **[Verification CI](https://github.com/kmrahul17/twiggy-genie/actions/runs/51639040456)**
+
+The free host may take about a minute to wake. Click **Try a demo order** for a fresh test profile. Public HTTPS verification exercised the official catalog, all 8 authenticated MCP tools, order confirmation, tracking, and two-user isolation. Live orders are simulated. The public demo currently runs in rules mode; no Groq credentials are configured.
+
 Ask for food in plain English or supported Hinglish, review a basket and live tool trace, confirm
 explicitly, then track a simulated order. The browser and external clients use the same eight
 authenticated MCP tools. No real orders or money.
