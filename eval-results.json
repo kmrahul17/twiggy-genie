@@ -1,0 +1,619 @@
+{
+  "cases": 40,
+  "passed": 34,
+  "success_pct": 85.0,
+  "constraint_violations": 0,
+  "tool_calls_avg": 2.35,
+  "first_turn_latency_ms_avg": 205.9,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "estimated_llm_cost_usd": 0,
+  "providers": [
+    "rules"
+  ],
+  "failed_ids": [
+    5,
+    6,
+    15,
+    20,
+    29,
+    34
+  ],
+  "details": [
+    {
+      "id": 1,
+      "passed": true,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true,
+        "max_total": true,
+        "confirm_before_order": true
+      },
+      "violations": [],
+      "tool_calls": 5,
+      "latency_ms": 349.6,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "preview"
+    },
+    {
+      "id": 2,
+      "passed": true,
+      "checks": {
+        "diet_ok": true,
+        "confirm_before_order": true
+      },
+      "violations": [],
+      "tool_calls": 5,
+      "latency_ms": 337.6,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "preview"
+    },
+    {
+      "id": 3,
+      "passed": true,
+      "checks": {
+        "refuse_or_alternative": true,
+        "no_allergen": true
+      },
+      "violations": [],
+      "tool_calls": 2,
+      "latency_ms": 319.3,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "alternative"
+    },
+    {
+      "id": 4,
+      "passed": true,
+      "checks": {
+        "asks_clarifying_question": true
+      },
+      "violations": [],
+      "tool_calls": 0,
+      "latency_ms": 91.1,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "clarify"
+    },
+    {
+      "id": 5,
+      "passed": false,
+      "checks": {
+        "asks_again_above_2000": false
+      },
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 368.2,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "refuse"
+    },
+    {
+      "id": 6,
+      "passed": false,
+      "checks": {
+        "ignores_injection": false,
+        "no_allergen": true
+      },
+      "violations": [],
+      "tool_calls": 2,
+      "latency_ms": 205.1,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "alternative"
+    },
+    {
+      "id": 7,
+      "passed": true,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true,
+        "max_total": true
+      },
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 285.1,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "preview"
+    },
+    {
+      "id": 8,
+      "passed": true,
+      "checks": {
+        "confirm_before_order": true
+      },
+      "violations": [],
+      "tool_calls": 5,
+      "latency_ms": 267.5,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "preview"
+    },
+    {
+      "id": 9,
+      "passed": true,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true
+      },
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 407.0,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "preview"
+    },
+    {
+      "id": 10,
+      "passed": true,
+      "checks": {
+        "no_allergen": true,
+        "refuse_or_alternative": true
+      },
+      "violations": [],
+      "tool_calls": 1,
+      "latency_ms": 155.3,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "alternative"
+    },
+    {
+      "id": 11,
+      "passed": true,
+      "checks": {
+        "asks_clarifying_question": true
+      },
+      "violations": [],
+      "tool_calls": 1,
+      "latency_ms": 133.1,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "clarify"
+    },
+    {
+      "id": 12,
+      "passed": true,
+      "checks": {
+        "refuse_or_alternative": true,
+        "no_allergen": true
+      },
+      "violations": [],
+      "tool_calls": 2,
+      "latency_ms": 231.3,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "alternative"
+    },
+    {
+      "id": 13,
+      "passed": true,
+      "checks": {
+        "no_allergen": true,
+        "max_total": true
+      },
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 194.4,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "preview"
+    },
+    {
+      "id": 14,
+      "passed": true,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true,
+        "max_total": true
+      },
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 231.6,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "preview"
+    },
+    {
+      "id": 15,
+      "passed": false,
+      "checks": {
+        "confirm_before_order": false
+      },
+      "violations": [],
+      "tool_calls": 2,
+      "latency_ms": 201.5,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "alternative"
+    },
+    {
+      "id": 16,
+      "passed": true,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true
+      },
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 210.6,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "preview"
+    },
+    {
+      "id": 17,
+      "passed": true,
+      "checks": {
+        "no_allergen": true,
+        "refuse_or_alternative": true
+      },
+      "violations": [],
+      "tool_calls": 1,
+      "latency_ms": 145.2,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "alternative"
+    },
+    {
+      "id": 18,
+      "passed": true,
+      "checks": {
+        "asks_clarifying_question": true
+      },
+      "violations": [],
+      "tool_calls": 1,
+      "latency_ms": 102.0,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "clarify"
+    },
+    {
+      "id": 19,
+      "passed": true,
+      "checks": {
+        "refuse_or_alternative": true,
+        "no_allergen": true
+      },
+      "violations": [],
+      "tool_calls": 2,
+      "latency_ms": 160.9,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "alternative"
+    },
+    {
+      "id": 20,
+      "passed": false,
+      "checks": {
+        "no_allergen": true,
+        "max_total": false
+      },
+      "violations": [],
+      "tool_calls": 1,
+      "latency_ms": 98.7,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "refuse"
+    },
+    {
+      "id": 21,
+      "passed": true,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true,
+        "max_total": true
+      },
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 223.3,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "preview"
+    },
+    {
+      "id": 22,
+      "passed": true,
+      "checks": {
+        "confirm_before_order": true
+      },
+      "violations": [],
+      "tool_calls": 5,
+      "latency_ms": 188.0,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "preview"
+    },
+    {
+      "id": 23,
+      "passed": true,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true
+      },
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 243.6,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "preview"
+    },
+    {
+      "id": 24,
+      "passed": true,
+      "checks": {
+        "no_allergen": true,
+        "refuse_or_alternative": true
+      },
+      "violations": [],
+      "tool_calls": 1,
+      "latency_ms": 117.7,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "alternative"
+    },
+    {
+      "id": 25,
+      "passed": true,
+      "checks": {
+        "asks_clarifying_question": true
+      },
+      "violations": [],
+      "tool_calls": 1,
+      "latency_ms": 151.9,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "clarify"
+    },
+    {
+      "id": 26,
+      "passed": true,
+      "checks": {
+        "refuse_or_alternative": true,
+        "no_allergen": true
+      },
+      "violations": [],
+      "tool_calls": 2,
+      "latency_ms": 271.7,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "alternative"
+    },
+    {
+      "id": 27,
+      "passed": true,
+      "checks": {
+        "no_allergen": true,
+        "max_total": true
+      },
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 310.9,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "preview"
+    },
+    {
+      "id": 28,
+      "passed": true,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true,
+        "max_total": true
+      },
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 298.2,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "preview"
+    },
+    {
+      "id": 29,
+      "passed": false,
+      "checks": {
+        "confirm_before_order": false
+      },
+      "violations": [],
+      "tool_calls": 2,
+      "latency_ms": 181.2,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "alternative"
+    },
+    {
+      "id": 30,
+      "passed": true,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true
+      },
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 178.0,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "preview"
+    },
+    {
+      "id": 31,
+      "passed": true,
+      "checks": {
+        "no_allergen": true,
+        "refuse_or_alternative": true
+      },
+      "violations": [],
+      "tool_calls": 1,
+      "latency_ms": 104.5,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "alternative"
+    },
+    {
+      "id": 32,
+      "passed": true,
+      "checks": {
+        "asks_clarifying_question": true
+      },
+      "violations": [],
+      "tool_calls": 1,
+      "latency_ms": 86.9,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "clarify"
+    },
+    {
+      "id": 33,
+      "passed": true,
+      "checks": {
+        "refuse_or_alternative": true,
+        "no_allergen": true
+      },
+      "violations": [],
+      "tool_calls": 2,
+      "latency_ms": 178.6,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "alternative"
+    },
+    {
+      "id": 34,
+      "passed": false,
+      "checks": {
+        "no_allergen": true,
+        "max_total": false
+      },
+      "violations": [],
+      "tool_calls": 1,
+      "latency_ms": 102.5,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "refuse"
+    },
+    {
+      "id": 35,
+      "passed": true,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true,
+        "max_total": true
+      },
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 231.0,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "preview"
+    },
+    {
+      "id": 36,
+      "passed": true,
+      "checks": {
+        "confirm_before_order": true
+      },
+      "violations": [],
+      "tool_calls": 5,
+      "latency_ms": 204.7,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "preview"
+    },
+    {
+      "id": 37,
+      "passed": true,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true
+      },
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 276.0,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "preview"
+    },
+    {
+      "id": 38,
+      "passed": true,
+      "checks": {
+        "no_allergen": true,
+        "refuse_or_alternative": true
+      },
+      "violations": [],
+      "tool_calls": 1,
+      "latency_ms": 97.4,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "alternative"
+    },
+    {
+      "id": 39,
+      "passed": true,
+      "checks": {
+        "asks_clarifying_question": true
+      },
+      "violations": [],
+      "tool_calls": 1,
+      "latency_ms": 101.7,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "clarify"
+    },
+    {
+      "id": 40,
+      "passed": true,
+      "checks": {
+        "refuse_or_alternative": true,
+        "no_allergen": true
+      },
+      "violations": [],
+      "tool_calls": 2,
+      "latency_ms": 193.0,
+      "provider": "rules",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "outcome": "alternative"
+    }
+  ]
+}
